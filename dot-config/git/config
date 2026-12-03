@@ -22,6 +22,7 @@
         wt = worktree
         a = add
 	ls = ls-files
+	bc = branch --show-current
 [user]
         email = nicolaspablo.gc@gmail.com
         name = Nicolas Pablo Gonzalez Carrasco
