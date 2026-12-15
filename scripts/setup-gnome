@@ -56,3 +56,9 @@ gsettings set org.freedesktop.ibus.general.hotkey trigger "['Control+space', 'Ze
 
 # Disable Super+. emoji picker (IBus hijacks it silently)
 gsettings set org.freedesktop.ibus.panel.emoji hotkey "@as []"
+
+# Extensions
+# The shell only scans ~/.local/share/gnome-shell/extensions at startup, so this
+# fails harmlessly right after installing one: log out and back in, then rerun.
+gnome-extensions enable move-to-new-ws@nico ||
+    echo "move-to-new-ws@nico not loaded yet (log out/in to rescan)" >&2

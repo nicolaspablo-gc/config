@@ -1,0 +1,7 @@
+{
+  "uuid": "move-to-new-ws@nico",
+  "name": "Move Window to New Workspace",
+  "description": "Move the focused window into a new workspace to the left or right of the current one",
+  "shell-version": ["45", "46", "47", "48", "49"],
+  "version": 1
+}

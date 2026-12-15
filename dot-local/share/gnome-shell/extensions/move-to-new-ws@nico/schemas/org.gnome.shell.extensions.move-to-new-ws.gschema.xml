@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.move-to-new-ws"
+          path="/org/gnome/shell/extensions/move-to-new-ws/">
+    <key name="move-left" type="s">
+      <default>'&lt;Super&gt;&lt;Alt&gt;comma'</default>
+      <summary>Move the focused window to a new workspace on the left</summary>
+    </key>
+    <key name="move-right" type="s">
+      <default>'&lt;Super&gt;&lt;Alt&gt;period'</default>
+      <summary>Move the focused window to a new workspace on the right</summary>
+    </key>
+    <key name="follow-window" type="b">
+      <default>true</default>
+      <summary>Switch to the new workspace after moving the window</summary>
+    </key>
+  </schema>
+</schemalist>
