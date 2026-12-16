@@ -23,6 +23,7 @@
         a = add
 	ls = ls-files
 	bc = branch --show-current
+	sp = stash pop
 [user]
         email = nicolaspablo.gc@gmail.com
         name = Nicolas Pablo Gonzalez Carrasco
